@@ -1,0 +1,692 @@
+[
+  {
+    "id": 177,
+    "title": "Smart Fitness Watch Pro",
+    "slug": "smart-fitness-watch-pro",
+    "price": 890,
+    "description": "Advanced fitness smartwatch with heart-rate tracking, GPS, and sleep analysis.",
+    "category": {
+      "id": 2,
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://i.ibb.co.com/YFJDYfDF/wiwu-sw01-pro-lite-black-smart-watch-11732622581.webp",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/xqR98TkT/images.jpg",
+      "https://i.ibb.co.com/tp0VF0TS/images.jpg",
+      "https://i.ibb.co.com/39VYdNmM/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:01:05.000Z",
+    "updatedAt": "2025-11-20T16:24:39.000Z"
+  },
+
+  {
+    "id": 178,
+    "title": "Wireless Noise Cancelling Headphones",
+    "slug": "wireless-noise-cancelling-headphones",
+    "price": 1290,
+    "description": "Premium wireless headphones with deep bass and active noise cancellation.",
+    "category": {
+      "id": 2,
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://i.ibb.co.com/VYk2qxk2/411883-noise-canceling-wireless-over-ear-on-ear-headphones-bose-quietcomfort-wireless-noise-cancelli.png",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/wNSj111h/images-1.jpg",
+      "https://i.ibb.co.com/TxBspf93/images-3.jpg",
+      "https://i.ibb.co.com/p6C50fLH/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:10:12.000Z",
+    "updatedAt": "2025-11-20T15:10:12.000Z"
+  },
+
+  {
+    "id": 179,
+    "title": "Ultra HD 4K Smart TV 55-inch",
+    "slug": "ultra-hd-4k-smart-tv-55-inch",
+    "price": 59900,
+    "description": "55-inch 4K Ultra HD Smart TV with HDR10 and built-in streaming apps.",
+    "category": {
+      "id": 2,
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://i.ibb.co.com/27YhJRYw/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/8L5R6rpC/download.jpg",
+      "https://i.ibb.co.com/HfFtcW0C/images-1.jpg",
+      "https://i.ibb.co.com/gFH6KkPz/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:12:45.000Z",
+    "updatedAt": "2025-11-20T15:12:45.000Z"
+  },
+
+  {
+    "id": 180,
+    "title": "Gaming Laptop RTX Series",
+    "slug": "gaming-laptop-rtx-series",
+    "price": 98000,
+    "description": "High-performance gaming laptop with RTX GPU, RGB keyboard, and 144Hz display.",
+    "category": {
+      "id": 2,
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://i.ibb.co.com/Zz5y6qj5/Asus-Rog-Strix-5-600x600.png",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/Ld5zxdqm/images-2.jpg",
+      "https://i.ibb.co.com/fYZ9MYd3/images-3.jpg",
+      "https://i.ibb.co.com/Xfw7wfM0/images-4.jpg"
+    ],
+    "creationAt": "2025-11-20T15:15:25.000Z",
+    "updatedAt": "2025-11-20T15:15:25.000Z"
+  },
+
+  {
+    "id": 181,
+    "title": "Portable Bluetooth Speaker",
+    "slug": "portable-bluetooth-speaker",
+    "price": 3200,
+    "description": "Water-resistant portable speaker with strong bass and 12-hour battery life.",
+    "category": {
+      "id": 2,
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://i.ibb.co.com/JwgNd86j/images-2.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/gY4QwtR/images-3.jpg",
+      "https://i.ibb.co.com/LDX50gsJ/images-4.jpg",
+      "https://i.ibb.co.com/4RKQhsFz/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:17:00.000Z",
+    "updatedAt": "2025-11-20T15:17:00.000Z"
+  },
+
+  {
+    "id": 182,
+    "title": "Ergonomic Office Chair",
+    "slug": "ergonomic-office-chair",
+    "price": 8400,
+    "description": "Comfortable ergonomic office chair with lumbar support and adjustable height.",
+    "category": {
+      "id": 3,
+      "name": "Furniture",
+      "slug": "furniture",
+      "image": "https://i.ibb.co.com/PZqFK50F/images-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/67QsqWfY/images-2.jpg",
+      "https://i.ibb.co.com/V0TykM9w/images-3.jpg",
+      "https://i.ibb.co.com/b58sMZHW/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:18:40.000Z",
+    "updatedAt": "2025-11-20T15:18:40.000Z"
+  },
+
+  {
+    "id": 183,
+    "title": "Premium Wooden Study Table",
+    "slug": "premium-wooden-study-table",
+    "price": 10900,
+    "description": "High-quality wooden table with storage drawers and polished finish.",
+    "category": {
+      "id": 3,
+      "name": "Furniture",
+      "slug": "furniture",
+      "image": "https://i.ibb.co.com/rKSKmQZz/3-ply-face-mask-500x500.webp",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/BVPwgNn3/Clarity-Study-Table-TV1-001.webp",
+      "https://i.ibb.co.com/7xFdrBR9/images-1.jpg",
+      "https://i.ibb.co.com/wZND95KS/WKSTDOOO1-1.jpg"
+    ],
+    "creationAt": "2025-11-20T15:20:10.000Z",
+    "updatedAt": "2025-11-20T15:20:10.000Z"
+  },
+
+  {
+    "id": 184,
+    "title": "Modern LED Floor Lamp",
+    "slug": "modern-led-floor-lamp",
+    "price": 2600,
+    "description": "Stylish LED floor lamp with adjustable brightness and warm light mode.",
+    "category": {
+      "id": 3,
+      "name": "Furniture",
+      "slug": "furniture",
+      "image": "https://i.ibb.co.com/1f2Mb8LK/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/zHsJLFcC/download-2.jpg",
+      "https://i.ibb.co.com/HRJSJN0/download-3.jpg",
+      "https://i.ibb.co.com/6RHZrrTT/download.jpg"
+    ],
+    "creationAt": "2025-11-20T15:23:55.000Z",
+    "updatedAt": "2025-11-20T15:23:55.000Z"
+  },
+
+  {
+    "id": 185,
+    "title": "Men's Casual Sneakers",
+    "slug": "mens-casual-sneakers",
+    "price": 1900,
+    "description": "Comfortable and stylish sneakers suitable for everyday wear.",
+    "category": {
+      "id": 4,
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "https://i.ibb.co.com/Lz0r88Fb/372a209-ADIDA00075295-2.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/zTJk6X9k/851f9ee8f78e4f228dbdfc1080de8b8d.webp",
+      "https://i.ibb.co.com/bMfYN3bG/Daily-4-0-Shoes-Black-IF4496-01-standard.jpg",
+      "https://i.ibb.co.com/7d9254x5/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:25:10.000Z",
+    "updatedAt": "2025-11-20T15:25:10.000Z"
+  },
+
+  {
+    "id": 186,
+    "title": "Stylish Leather Handbag",
+    "slug": "stylish-leather-handbag",
+    "price": 3400,
+    "description": "Premium leather handbag with multiple compartments and elegant design.",
+    "category": {
+      "id": 4,
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "https://i.ibb.co.com/d01WJPZN/download.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/hxNgY77L/images-1.jpg",
+      "https://i.ibb.co.com/JR37svLw/images-2.jpg",
+      "https://i.ibb.co.com/dwdZGmSp/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:27:33.000Z",
+    "updatedAt": "2025-11-20T15:27:33.000Z"
+  },
+
+  {
+    "id": 187,
+    "title": "Men's Digital Sports Watch",
+    "slug": "mens-digital-sports-watch",
+    "price": 2400,
+    "description": "Digital watch with stopwatch, LED display, and water resistance.",
+    "category": {
+      "id": 4,
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "https://i.ibb.co.com/HLghCKF9/Timex-UFC-TW2-V89000-1.webp",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/m5J53VTM/Timex-UFC-TW2-V89000-2-686e6695e314a.webp",
+      "https://i.ibb.co.com/Lh6MpMqV/Timex-UFC-TW2-V89000-686e6d90c074d.webp",
+      "https://i.ibb.co.com/Lh6MpMqV/Timex-UFC-TW2-V89000-686e6d90c074d.webp"
+    ],
+    "creationAt": "2025-11-20T15:29:14.000Z",
+    "updatedAt": "2025-11-20T15:29:14.000Z"
+  },
+
+  {
+    "id": 188,
+    "title": "Cotton Round Neck T-Shirt",
+    "slug": "cotton-round-neck-tshirt",
+    "price": 650,
+    "description": "Soft cotton T-shirt available in multiple colors.",
+    "category": {
+      "id": 4,
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "https://i.ibb.co.com/Rp4qKP0S/5e666355-2d37-4675-9a10-e576e0102798.png",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/DjtY0m1/images-1.jpg",
+      "https://i.ibb.co.com/Dgf7mJTb/images-2.jpg",
+      "https://i.ibb.co.com/ksWCV42D/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:30:50.000Z",
+    "updatedAt": "2025-11-20T15:30:50.000Z"
+  },
+
+  {
+    "id": 189,
+    "title": "Women's Winter Jacket",
+    "slug": "womens-winter-jacket",
+    "price": 5200,
+    "description": "Warm and stylish winter jacket with soft inner lining.",
+    "category": {
+      "id": 4,
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "https://i.ibb.co.com/7dtPVfzC/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/PGxjY9c1/download-2.jpg",
+      "https://i.ibb.co.com/rGKg4ThL/download.jpg",
+      "https://i.ibb.co.com/93vzYGc3/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:33:11.000Z",
+    "updatedAt": "2025-11-20T15:33:11.000Z"
+  },
+
+  {
+    "id": 190,
+    "title": "Women's Soft Shawl",
+    "slug": "womens-soft-shawl",
+    "price": 950,
+    "description": "Comfortable shawl made with soft wool fabric.",
+    "category": {
+      "id": 4,
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "https://i.ibb.co.com/rKGDCNGr/download-3.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/YTRsB3nn/images-1.jpg",
+      "https://i.ibb.co.com/8DyKhttk/images-2.jpg",
+      "https://i.ibb.co.com/qFxD1931/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:34:55.000Z",
+    "updatedAt": "2025-11-20T15:34:55.000Z"
+  },
+
+  {
+    "id": 191,
+    "title": "Kids Casual Shoes",
+    "slug": "kids-casual-shoes",
+    "price": 1190,
+    "description": "Lightweight shoes designed for kids with flexible soles.",
+    "category": {
+      "id": 5,
+      "name": "Kids",
+      "slug": "kids",
+      "image": "https://i.ibb.co.com/Z6ZgNfJW/b661705b-3d4a-4594-9e7f-fadbbcb9aceb.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/mCzdY7vB/images.jpg",
+      "https://i.ibb.co.com/kVkSMhQ1/download.jpg",
+      "https://i.ibb.co.com/mCzdY7vB/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:36:37.000Z",
+    "updatedAt": "2025-11-20T15:36:37.000Z"
+  },
+
+  {
+    "id": 192,
+    "title": "Kids Soft Cotton Hoodie",
+    "slug": "kids-soft-cotton-hoodie",
+    "price": 1600,
+    "description": "Warm cotton hoodie perfect for kids during winter.",
+    "category": {
+      "id": 5,
+      "name": "Kids",
+      "slug": "kids",
+      "image": "https://i.ibb.co.com/BHRZqHy7/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/nNKVC6Zf/download-2.jpg",
+      "https://i.ibb.co.com/BKLHWVmr/download-3.jpg",
+      "https://i.ibb.co.com/pqSyvSJ/download.jpg"
+    ],
+    "creationAt": "2025-11-20T15:38:44.000Z",
+    "updatedAt": "2025-11-20T15:38:44.000Z"
+  },
+  {
+    "id": 193,
+    "title": "Kids Fun Learning Tablet",
+    "slug": "kids-fun-learning-tablet",
+    "price": 4500,
+    "description": "Interactive learning tablet for kids with educational apps and parental mode.",
+    "category": {
+      "id": 5,
+      "name": "Kids",
+      "slug": "kids",
+      "image": "https://i.ibb.co.com/zhPs76SP/download.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/MxFKXSbp/images-1.jpg",
+      "https://i.ibb.co.com/v65zPx7J/images-2.jpg",
+      "https://i.ibb.co.com/BHMkZKc3/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:40:12.000Z",
+    "updatedAt": "2025-11-20T15:40:12.000Z"
+  },
+
+  {
+    "id": 194,
+    "title": "Kids Mini Backpack",
+    "slug": "kids-mini-backpack",
+    "price": 750,
+    "description": "Lightweight and colorful mini backpack suitable for school children.",
+    "category": {
+      "id": 5,
+      "name": "Kids",
+      "slug": "kids",
+      "image": "https://i.ibb.co.com/G4W1J00m/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/Df6Xczgp/download.jpg",
+      "https://i.ibb.co.com/Vc0QKwtg/images-1.jpg",
+      "https://i.ibb.co.com/V86wnP6/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:42:05.000Z",
+    "updatedAt": "2025-11-20T15:42:05.000Z"
+  },
+
+  {
+    "id": 195,
+    "title": "Stylish Sunglasses UV Protection",
+    "slug": "stylish-sunglasses-uv-protection",
+    "price": 1300,
+    "description": "Trendy sunglasses with UV400 protection and durable frame.",
+    "category": {
+      "id": 4,
+      "name": "Fashion",
+      "slug": "fashion",
+      "image": "https://i.ibb.co.com/p6FZDggn/1083707-sunglasees-uv-protection-rectangular-stylish-sun-glasses-for-men-women-black-lens.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/RkBPH6H1/1083709-sunglasees-uv-protection-rectangular-stylish-sun-glasses-for-men-women-black-lens-1.jpg",
+      "https://i.ibb.co.com/RkBPH6H1/1083709-sunglasees-uv-protection-rectangular-stylish-sun-glasses-for-men-women-black-lens-1.jpg",
+      "https://i.ibb.co.com/k26ZhyGT/1083710-sunglasees-uv-protection-rectangular-stylish-sun-glasses-for-men-women-black-lens.jpg"
+    ],
+    "creationAt": "2025-11-20T15:43:55.000Z",
+    "updatedAt": "2025-11-20T15:43:55.000Z"
+  },
+
+  {
+    "id": 196,
+    "title": "Wireless Keyboard + Mouse Combo",
+    "slug": "wireless-keyboard-mouse-combo",
+    "price": 2100,
+    "description": "Slim wireless keyboard with silent keys and responsive wireless mouse.",
+    "category": {
+      "id": 2,
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://i.ibb.co.com/kgwRnxsC/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/Y7DGnf14/download-2.jpg",
+      "https://i.ibb.co.com/Y7DGnf14/download-2.jpg",
+      "https://i.ibb.co.com/v4pXjVFf/download.jpg"
+    ],
+    "creationAt": "2025-11-20T15:45:30.000Z",
+    "updatedAt": "2025-11-20T15:45:30.000Z"
+  },
+
+  {
+    "id": 197,
+    "title": "Smart Home WiFi Camera",
+    "slug": "smart-home-wifi-camera",
+    "price": 3200,
+    "description": "Security WiFi camera with night vision, motion detection, and cloud storage.",
+    "category": {
+      "id": 2,
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://i.ibb.co.com/1fbGJ405/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/Y7LQRs6k/download-2.jpg",
+      "https://i.ibb.co.com/k25Hs8kc/download-4.jpg",
+      "https://i.ibb.co.com/LXbzGSK6/download.jpg"
+    ],
+    "creationAt": "2025-11-20T15:47:20.000Z",
+    "updatedAt": "2025-11-20T15:47:20.000Z"
+  },
+
+  {
+    "id": 198,
+    "title": "USB-C Fast Charger 25W",
+    "slug": "usb-c-fast-charger-25w",
+    "price": 790,
+    "description": "Powerful 25W USB-C fast charger compatible with most smartphones.",
+    "category": {
+      "id": 2,
+      "name": "Electronics",
+      "slug": "electronics",
+      "image": "https://i.ibb.co.com/WWgDtVSf/download-3.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/whTVpZCC/download-5.jpg",
+      "https://i.ibb.co.com/FFLnmx2/download-6.jpg",
+      "https://i.ibb.co.com/SwksfMyt/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:49:02.000Z",
+    "updatedAt": "2025-11-20T15:49:02.000Z"
+  },
+
+  {
+    "id": 199,
+    "title": "Electric Kettle 1.8L Steel Body",
+    "slug": "electric-kettle-1-8l-steel-body",
+    "price": 1450,
+    "description": "Durable stainless steel electric kettle with auto shut-off.",
+    "category": {
+      "id": 6,
+      "name": "Home Appliances",
+      "slug": "home-appliances",
+      "image": "https://i.ibb.co.com/tWwVPY3/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/rRg8kvD1/download-2.jpg",
+      "https://i.ibb.co.com/60fDnRYq/download.jpg",
+      "https://i.ibb.co.com/Fb4wv7Tx/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:51:10.000Z",
+    "updatedAt": "2025-11-20T15:51:10.000Z"
+  },
+
+  {
+    "id": 200,
+    "title": "Automatic Rice Cooker 2.8L",
+    "slug": "automatic-rice-cooker-2-8l",
+    "price": 3200,
+    "description": "Electric rice cooker with non-stick pot and auto warm mode.",
+    "category": {
+      "id": 6,
+      "name": "Home Appliances",
+      "slug": "home-appliances",
+      "image": "https://i.ibb.co.com/FbMvJs7y/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/RGc1sX6x/download-2.jpg",
+      "https://i.ibb.co.com/0ybrHxPM/download-3.jpg",
+      "https://i.ibb.co.com/5hP5gfV6/download.jpg"
+    ],
+    "creationAt": "2025-11-20T15:53:44.000Z",
+    "updatedAt": "2025-11-20T15:53:44.000Z"
+  },
+
+  {
+    "id": 201,
+    "title": "Electric Blender 600W",
+    "slug": "electric-blender-600w",
+    "price": 2100,
+    "description": "High-speed blender perfect for smoothies and food preparation.",
+    "category": {
+      "id": 6,
+      "name": "Home Appliances",
+      "slug": "home-appliances",
+      "image": "https://i.ibb.co.com/DHdkvLnx/download-2.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/d09mS7Mr/download-1.jpg",
+      "https://i.ibb.co.com/PZWWFT49/download-4.jpg",
+      "https://i.ibb.co.com/nNSVJBdX/download.jpg"
+    ],
+    "creationAt": "2025-11-20T15:55:22.000Z",
+    "updatedAt": "2025-11-20T15:55:22.000Z"
+  },
+
+  {
+    "id": 202,
+    "title": "Stainless Steel Cookware Set (5 pcs)",
+    "slug": "stainless-steel-cookware-set",
+    "price": 7400,
+    "description": "Premium stainless steel cookware set including 5 multi-purpose pots.",
+    "category": {
+      "id": 6,
+      "name": "Home Appliances",
+      "slug": "home-appliances",
+      "image": "https://i.ibb.co.com/6RZJ65LD/download.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/jP1HG0Tq/images-1.jpg",
+      "https://i.ibb.co.com/8LrxK79q/images-2.jpg",
+      "https://i.ibb.co.com/7x3YZd10/images.jpg"
+    ],
+    "creationAt": "2025-11-20T15:58:41.000Z",
+    "updatedAt": "2025-11-20T15:58:41.000Z"
+  },
+
+  {
+    "id": 203,
+    "title": "Living Room Sofa Set (3+2)",
+    "slug": "living-room-sofa-set",
+    "price": 45900,
+    "description": "Premium fabric sofa set including 3-seater and 2-seater.",
+    "category": {
+      "id": 3,
+      "name": "Furniture",
+      "slug": "furniture",
+      "image": "https://i.ibb.co.com/Rpd3mFZm/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/whdQWyRK/download-2.jpg",
+      "https://i.ibb.co.com/RFbBqtL/download-3.jpg",
+      "https://i.ibb.co.com/RFbBqtL/download-3.jpg"
+    ],
+    "creationAt": "2025-11-20T16:00:33.000Z",
+    "updatedAt": "2025-11-20T16:00:33.000Z"
+  },
+
+  {
+    "id": 204,
+    "title": "Stylish Bedroom Wardrobe",
+    "slug": "stylish-bedroom-wardrobe",
+    "price": 28900,
+    "description": "Large wardrobe with sliding doors and premium wood finish.",
+    "category": {
+      "id": 3,
+      "name": "Furniture",
+      "slug": "furniture",
+      "image": "https://i.ibb.co.com/6cmSQmKW/download-1.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/9HCc7Wzq/download-2.jpg",
+      "https://i.ibb.co.com/F4Kp7Mbs/download-3.jpg",
+      "https://i.ibb.co.com/0VmTyk8d/download.jpg"
+    ],
+    "creationAt": "2025-11-20T16:03:18.000Z",
+    "updatedAt": "2025-11-20T16:03:18.000Z"
+  },
+
+  {
+    "id": 205,
+    "title": "Portable Study Lamp",
+    "slug": "portable-study-lamp",
+    "price": 740,
+    "description": "Rechargeable study lamp with adjustable brightness and eye protection mode.",
+    "category": {
+      "id": 3,
+      "name": "Furniture",
+      "slug": "furniture",
+      "image": "https://i.ibb.co.com/20jbZ4qR/images-2.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/1t20Qjwh/images-1.jpg",
+      "https://i.ibb.co.com/4n8bggHn/images-3.jpg",
+      "https://i.ibb.co.com/XrYwzZzY/images.jpg"
+    ],
+    "creationAt": "2025-11-20T16:05:25.000Z",
+    "updatedAt": "2025-11-20T16:05:25.000Z"
+  },
+
+  {
+    "id": 206,
+    "title": "High-Speed Table Fan",
+    "slug": "high-speed-table-fan",
+    "price": 1850,
+    "description": "3-blade high-speed fan with low noise performance.",
+    "category": {
+      "id": 6,
+      "name": "Home Appliances",
+      "slug": "home-appliances",
+      "image": "https://i.ibb.co.com/DDyY5JVc/download.jpg",
+      "creationAt": "2025-11-19T22:27:11.000Z",
+      "updatedAt": "2025-11-19T22:27:11.000Z"
+    },
+    "images": [
+      "https://i.ibb.co.com/4ZjggFTH/download-1.jpg",
+      "https://i.ibb.co.com/s75CTdB/download-2.jpg",
+      "https://i.ibb.co.com/CspT4Bxr/download-3.jpg"
+    ],
+    "creationAt": "2025-11-20T16:08:10.000Z",
+    "updatedAt": "2025-11-20T16:08:10.000Z"
+  }
+
+
+]
