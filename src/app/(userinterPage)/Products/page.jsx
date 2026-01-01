@@ -21,7 +21,7 @@ const page = () => {
         <div className='w-11/12 mx-auto'>
             <div className='flex  '>
                 {
-                    catagoryList.map(catagori => <button className='ml-6 border-b '>{catagori}</button>)
+                    catagoryList.map(catagori => <button key={catagori} className='ml-6 border-b '>{catagori}</button>)
                 }
             </div>
            <div className='sm:grid grid-cols-4 gap-5 mt-7 '>
